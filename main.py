@@ -1,13 +1,13 @@
 """Entry for: Funniest One-Line World Prediction for 2030
 
-Writes the one-line entry to /output/entry.txt (135 of at most 180 characters).
+Writes the one-line entry to /output/entry.txt (140 of at most 180 characters).
 Falls back to ./output/entry.txt only where /output cannot be created (local runs).
 """
 
 import os
 
 ENTRY = (
-    'In 2030, couples will argue through their AI assistants, then both assistants will apologise and book a restaurant neither human chose.'
+    'In 2030, couples will argue through AI assistants, which will apologise to each other and book a restaurant neither human wanted, for 7 p.m.'
 )
 
 
